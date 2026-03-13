@@ -1,0 +1,4 @@
+/* Base styles are now in index.css handled by Tailwind */
+#root {
+  @apply min-h-screen flex flex-col;
+}
